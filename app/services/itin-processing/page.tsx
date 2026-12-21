@@ -284,7 +284,7 @@ export default function ITINProcessingPage() {
                 Social Security number (SSN). It's used for filing federal tax returns.
               </p>
               <p className="mt-4 text-muted-foreground">
-                MVSR Tax is an IRS-Certified Acceptance Agent (CAA), authorized to accept ITIN 
+                FynovaTax is an IRS-Certified Acceptance Agent (CAA), authorized to accept ITIN 
                 applications. As a CAA, we review your application documents and submit them 
                 directly to the IRS, saving you time and the hassle of mailing originals or 
                 visiting an IRS office.
@@ -487,7 +487,7 @@ export default function ITINProcessingPage() {
           >
             <div className="mb-12 max-w-2xl">
               <h2 className="font-serif text-3xl tracking-tight text-foreground">
-                Why Choose MVSR Tax
+                Why Choose FynovaTax
               </h2>
               <p className="mt-4 text-muted-foreground">
                 Trust our expertise to simplify your ITIN application process and ensure success.

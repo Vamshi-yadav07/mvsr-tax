@@ -147,7 +147,7 @@ const payrollFaqs = [
     answer: "Absolutely! We manage payroll for all types of employees including hourly workers, salaried staff, part-time employees, and independent contractors. We calculate wages, overtime, bonuses, and commissions accurately according to your specific pay structures.",
   },
   {
-    question: "What payroll services does MVSR Tax offer?",
+    question: "What payroll services does FynovaTax offer?",
     answer: "We offer comprehensive payroll services including wage calculation, tax withholding, direct deposit setup, quarterly and annual tax filings (Forms 940, 941), W-2 preparation, state payroll tax compliance, and new hire reporting. We handle payroll for businesses of all sizes across all 50 states.",
   },
   {
@@ -170,7 +170,7 @@ const bookkeepingFaqs = [
     answer: "We provide financial reports on a schedule that works for your business—monthly, quarterly, or as needed. Standard reports include profit and loss statements, balance sheets, cash flow statements, and accounts receivable/payable aging reports. You'll also have access to real-time reports through our client portal.",
   },
   {
-    question: "What type of bookkeeping services does MVSR Tax provide?",
+    question: "What type of bookkeeping services does FynovaTax provide?",
     answer: "We provide full-service bookkeeping including transaction recording, accounts payable/receivable management, bank reconciliation, financial statement preparation, chart of accounts maintenance, adjusting entries, and monthly/quarterly financial reporting. We customize our services to fit your specific business needs.",
   },
   {
@@ -413,7 +413,7 @@ export default function PayrollBookkeepingPage() {
                 <span className="text-primary">Maximize Efficiency</span>
               </h1>
               <p className="mt-6 text-lg leading-relaxed text-muted-foreground">
-                At MVSR Tax, we take the stress out of payroll and bookkeeping, 
+                At FynovaTax, we take the stress out of payroll and bookkeeping, 
                 offering seamless solutions that keep your business compliant, 
                 organized, and ready for the future.
               </p>
@@ -454,7 +454,7 @@ export default function PayrollBookkeepingPage() {
                   <Calculator className="size-6 text-primary" />
                 </div>
                 <h3 className="font-serif text-lg text-foreground">
-                  Why Choose MVSR Tax?
+                  Why Choose FynovaTax?
                 </h3>
                 <p className="mt-3 text-sm text-muted-foreground">
                   With our tailored services, expert team, and cutting-edge technology, 
@@ -768,7 +768,7 @@ export default function PayrollBookkeepingPage() {
             <p className="mx-auto mt-4 max-w-xl text-background/70">
               We take the stress out of payroll and bookkeeping, offering seamless 
               solutions that keep your business compliant, organized, and ready for 
-              the future. Contact MVSR Tax today!
+              the future. Contact FynovaTax today!
             </p>
             <div className="mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">
               <Button

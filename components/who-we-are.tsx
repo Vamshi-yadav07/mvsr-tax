@@ -71,7 +71,7 @@ export function WhoWeAre() {
 
             {/* Description */}
             <p className="mt-6 text-lg leading-relaxed text-muted-foreground">
-              MVSR Tax Services is a certified IRS Enrolled Agent practice, 
+              FynovaTax Services is a certified IRS Enrolled Agent practice, 
               delivering expert financial solutions with a personal touch. 
               We believe in building lasting relationships founded on trust, 
               transparency, and results.

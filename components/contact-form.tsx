@@ -42,7 +42,7 @@ const services = [
 ]
 
 const contactDetails = [
-  { icon: Mail, label: "Email", value: "info@mvsrtax.com", href: "mailto:info@mvsrtax.com" },
+  { icon: Mail, label: "Email", value: "info@fynovatax.com", href: "mailto:info@fynovatax.com" },
   { icon: Phone, label: "Phone", value: "(555) 123-4567", href: "tel:+15551234567" },
   { icon: MapPin, label: "Office", value: "Mon - Fri: 9AM - 6PM", href: null },
 ]

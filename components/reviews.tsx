@@ -15,13 +15,13 @@ const reviews: Review[] = [
     id: 1,
     name: "Sarah Johnson",
     role: "Small Business Owner",
-    testimonial: "MVSR Tax transformed how I approach my business finances. Their expertise and personal attention made the entire process seamless.",
+    testimonial: "FynovaTax transformed how I approach my business finances. Their expertise and personal attention made the entire process seamless.",
   },
   {
     id: 2,
     name: "Michael Chen",
     role: "Tech Entrepreneur",
-    testimonial: "I was overwhelmed with tax complexities until I found MVSR. They saved me both time and significant money with their strategic approach.",
+    testimonial: "I was overwhelmed with tax complexities until I found FynovaTax. They saved me both time and significant money with their strategic approach.",
   },
   {
     id: 3,
@@ -45,7 +45,7 @@ const reviews: Review[] = [
     id: 6,
     name: "James Thompson",
     role: "Restaurant Owner",
-    testimonial: "Running a restaurant is demanding enough. MVSR handles all my tax needs with precision, letting me focus on my customers.",
+    testimonial: "Running a restaurant is demanding enough. FynovaTax handles all my tax needs with precision, letting me focus on my customers.",
   },
 ]
 

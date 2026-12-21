@@ -191,7 +191,7 @@ export default function IndividualTaxPage() {
                 Individual Tax Preparation Services
               </h1>
               <p className="mt-6 text-lg leading-relaxed text-muted-foreground">
-                Tackle Tax Season with Confidence – Let MVSR Tax Simplify the Process!
+                Tackle Tax Season with Confidence – Let FynovaTax Simplify the Process!
                 Keeping up with today's ever-changing tax laws can make even a simple
                 tax return feel like a daunting task.
               </p>
@@ -262,7 +262,7 @@ export default function IndividualTaxPage() {
                 Our Areas of Expertise
               </h2>
               <p className="mt-4 text-muted-foreground">
-                At MVSR Tax, we specialize in personalized, precise, and efficient tax
+                At FynovaTax, we specialize in personalized, precise, and efficient tax
                 solutions tailored to your unique financial situation. Our experienced
                 professionals stay ahead of the latest tax laws.
               </p>
@@ -383,10 +383,10 @@ export default function IndividualTaxPage() {
             className="mb-20"
           >
             <h2 className="font-serif text-3xl tracking-tight text-foreground">
-              Why Choose MVSR Tax
+              Why Choose FynovaTax
             </h2>
             <p className="mt-4 max-w-2xl text-muted-foreground">
-              With thousands of satisfied clients across the USA, MVSR Tax is your
+              With thousands of satisfied clients across the USA, FynovaTax is your
               trusted partner for reliable, personalized tax preparation services.
             </p>
 
@@ -534,7 +534,7 @@ export default function IndividualTaxPage() {
               Ready to take the stress out of tax season?
             </h2>
             <p className="mx-auto mt-4 max-w-xl text-background/70">
-              Trust MVSR Tax to provide accurate and efficient tax preparation services.
+              Trust FynovaTax to provide accurate and efficient tax preparation services.
               We've helped thousands of clients across the country minimize their tax
               liabilities and optimize their financial strategies.
             </p>

@@ -387,7 +387,7 @@ export default function BusinessFormationPage() {
               </h1>
               <p className="mt-6 text-lg leading-relaxed text-muted-foreground">
                 Starting a business is an exciting journey, but navigating the legal 
-                and financial complexities can be overwhelming. That's where MVSR Tax 
+                and financial complexities can be overwhelming. That's where FynovaTax 
                 steps in! Our expert Business Formation Services are designed to get 
                 your business up and running with ease.
               </p>
@@ -607,11 +607,11 @@ export default function BusinessFormationPage() {
               <div className="grid gap-8 lg:grid-cols-2 lg:gap-12">
                 <div>
                   <h2 className="font-serif text-3xl tracking-tight text-foreground">
-                    Why Choose MVSR Tax for Business Formation?
+                    Why Choose FynovaTax for Business Formation?
                   </h2>
                   <p className="mt-4 text-muted-foreground">
                     Starting your business should be an exciting step forward, not a 
-                    daunting task. With MVSR Tax, you get expert advice, seamless 
+                    daunting task. With FynovaTax, you get expert advice, seamless 
                     paperwork handling, and strategic guidance—all designed to set 
                     you up for success.
                   </p>
@@ -690,7 +690,7 @@ export default function BusinessFormationPage() {
                 </h2>
                 <p className="mt-4 text-muted-foreground">
                   The first step to hassle-free business formation starts by reaching 
-                  out to one of our representatives. Let MVSR Tax turn your vision 
+                  out to one of our representatives. Let FynovaTax turn your vision 
                   into reality—efficiently, compliantly, and confidently.
                 </p>
 
@@ -737,7 +737,7 @@ export default function BusinessFormationPage() {
               Turn Your Vision Into Reality
             </h2>
             <p className="mx-auto mt-4 max-w-xl text-background/70">
-              Starting your business should be an exciting step forward. With MVSR Tax, 
+              Starting your business should be an exciting step forward. With FynovaTax, 
               you get expert advice, seamless paperwork handling, and strategic guidance—all 
               designed to set you up for success. Contact us today!
             </p>

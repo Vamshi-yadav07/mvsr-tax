@@ -367,7 +367,7 @@ export default function ForeignInvestmentPage() {
                 <span className="text-primary">for U.S. Residents</span>
               </h1>
               <p className="mt-6 text-lg leading-relaxed text-muted-foreground">
-                At MVSR Tax, we provide specialized Investment Services for U.S. 
+                At FynovaTax, we provide specialized Investment Services for U.S. 
                 residents interested in investing in India. Whether you're looking 
                 to diversify your portfolio, explore real estate opportunities, or 
                 invest in Indian financial markets, our expert team is here to guide you.
@@ -530,7 +530,7 @@ export default function ForeignInvestmentPage() {
           >
             <div className="mb-12 max-w-2xl">
               <h2 className="font-serif text-3xl tracking-tight text-foreground">
-                Why Choose MVSR Tax
+                Why Choose FynovaTax
               </h2>
               <p className="mt-4 text-muted-foreground">
                 Bay Area, Fremont, and Dublin, CA
@@ -610,7 +610,7 @@ export default function ForeignInvestmentPage() {
                   Ready to Invest in India?
                 </h2>
                 <p className="mt-4 text-muted-foreground">
-                  MVSR Tax is here to help you navigate the complexities of cross-border 
+                  FynovaTax is here to help you navigate the complexities of cross-border 
                   investing with ease. Whether you're located in Fremont, Dublin, or 
                   anywhere in the Bay Area, our team of experts is ready to provide 
                   the guidance you need.
@@ -659,7 +659,7 @@ export default function ForeignInvestmentPage() {
               Invest in India with Confidence
             </h2>
             <p className="mx-auto mt-4 max-w-xl text-background/70">
-              Ready to explore investment opportunities in India? MVSR Tax is here 
+              Ready to explore investment opportunities in India? FynovaTax is here 
               to help you navigate the complexities of cross-border investing with ease. 
               Our team of experts is ready to help you grow your wealth through Indian investments.
             </p>

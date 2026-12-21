@@ -172,7 +172,7 @@ export default function BlogsPage() {
                                 Stay Informed
                             </h2>
                             <p className="mx-auto mt-4 max-w-lg text-primary-foreground/70">
-                                Get the latest tax tips, financial insights, and MVSR Tax updates
+                                Get the latest tax tips, financial insights, and FynovaTax updates
                                 delivered right to your inbox.
                             </p>
                             <form

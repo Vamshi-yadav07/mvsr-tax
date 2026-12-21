@@ -349,7 +349,7 @@ export default function FBARPage() {
                 FBAR & FATCA Filing Services
               </h1>
               <p className="mt-6 text-lg leading-relaxed text-muted-foreground">
-                At MVSR Tax, we specialize in FBAR (Foreign Bank Account Reporting) and 
+                At FynovaTax, we specialize in FBAR (Foreign Bank Account Reporting) and 
                 FATCA (Foreign Account Tax Compliance Act) filing services, ensuring that 
                 U.S. taxpayers with foreign financial accounts comply with all IRS regulations.
               </p>
@@ -522,7 +522,7 @@ export default function FBARPage() {
           >
             <div className="mb-12 max-w-2xl">
               <h2 className="font-serif text-3xl tracking-tight text-foreground">
-                Why Choose MVSR Tax for FBAR
+                Why Choose FynovaTax for FBAR
               </h2>
               <p className="mt-4 text-muted-foreground">
                 Expert guidance for your international tax compliance needs.
@@ -655,7 +655,7 @@ export default function FBARPage() {
               Stay Compliant with Your Foreign Accounts
             </h2>
             <p className="mx-auto mt-4 max-w-xl text-background/70">
-              With MVSR Tax, you can have peace of mind knowing your international 
+              With FynovaTax, you can have peace of mind knowing your international 
               financial matters are in expert hands. We provide tailored solutions 
               to keep you compliant while minimizing risks.
             </p>

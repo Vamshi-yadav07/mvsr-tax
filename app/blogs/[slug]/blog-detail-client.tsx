@@ -148,7 +148,7 @@ export default function BlogDetailClient({
                                                 className={`flex h-full w-full items-center justify-center bg-gradient-to-br ${related.gradient}`}
                                             >
                                                 <span className="text-3xl font-bold text-white/20">
-                                                    MVSR
+                                                    FynovaTax
                                                 </span>
                                             </div>
                                         )}

@@ -11,7 +11,7 @@ const plusJakartaSans = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "MVSR Tax | Expert Tax & Accounting Services",
+  title: "FynovaTax | Expert Tax & Accounting Services",
   description: "Professional tax solutions for individuals and businesses across the United States",
 };
 

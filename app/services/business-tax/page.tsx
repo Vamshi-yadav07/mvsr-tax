@@ -421,7 +421,7 @@ export default function BusinessTaxPage() {
                 <span className="text-primary">Maximum Savings</span>
               </h1>
               <p className="mt-6 text-lg leading-relaxed text-muted-foreground">
-                Navigating business taxes doesn't have to be a headache. MVSR Tax's 
+                Navigating business taxes doesn't have to be a headache. FynovaTax's 
                 Business Tax Filing Services are designed to take the stress out of 
                 tax season, ensuring that your returns are filed accurately, on time, 
                 and with maximum tax-saving opportunities.
@@ -454,7 +454,7 @@ export default function BusinessTaxPage() {
                   <Building2 className="size-6 text-primary" />
                 </div>
                 <h3 className="font-serif text-lg text-foreground">
-                  Why Choose MVSR Tax?
+                  Why Choose FynovaTax?
                 </h3>
                 <p className="mt-3 text-sm text-muted-foreground">
                   We take the complexity out of business tax filing, offering expert 
@@ -771,7 +771,7 @@ export default function BusinessTaxPage() {
               Hassle-Free Filing, Maximized Savings
             </h2>
             <p className="mx-auto mt-4 max-w-xl text-background/70">
-              Let MVSR Tax handle your business taxes with expert guidance, precise 
+              Let FynovaTax handle your business taxes with expert guidance, precise 
               filings, and a proactive approach to minimizing your tax liability. 
               Contact us today and let's start optimizing your tax filings for success!
             </p>

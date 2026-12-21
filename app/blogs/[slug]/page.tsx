@@ -16,7 +16,7 @@ export async function generateMetadata({ params }: { params: Params }) {
     if (!blog) return { title: "Blog Not Found" }
 
     return {
-        title: `${blog.title} | MVSR Tax Blog`,
+        title: `${blog.title} | FynovaTax Blog`,
         description: blog.excerpt,
     }
 }

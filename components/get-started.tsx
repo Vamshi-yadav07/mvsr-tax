@@ -47,8 +47,8 @@ const contactDetails = [
   {
     icon: Mail,
     label: "Email",
-    value: "info@mvsrtax.com",
-    href: "mailto:info@mvsrtax.com"
+    value: "info@fynovatax.com",
+    href: "mailto:info@fynovatax.com"
   },
   {
     icon: Phone,

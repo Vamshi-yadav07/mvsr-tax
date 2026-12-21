@@ -2,6 +2,7 @@
 
 import * as React from "react"
 import Link from "next/link"
+import { Logo } from "@/components/logo"
 import { motion, AnimatePresence } from "framer-motion"
 import { Menu, X, ArrowUpRight, ChevronDown } from "lucide-react"
 
@@ -68,13 +69,8 @@ export function Navbar() {
       >
         <div className="mx-auto flex h-20 max-w-6xl items-center justify-between px-6 lg:px-8">
           {/* Logo */}
-          <Link href="/" className="group flex items-baseline gap-0.5">
-            <span className="font-serif text-2xl tracking-tight text-foreground">
-              MVSR
-            </span>
-            <span className="text-lg font-medium tracking-tight text-primary">
-              tax
-            </span>
+          <Link href="/" className="group flex" aria-label="FynovaTax home">
+            <Logo />
           </Link>
 
           {/* Desktop Navigation */}

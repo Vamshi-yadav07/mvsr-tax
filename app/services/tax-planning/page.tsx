@@ -379,7 +379,7 @@ export default function TaxPlanningPage() {
                 <span className="text-primary">Bigger Savings</span>
               </h1>
               <p className="mt-6 text-lg leading-relaxed text-muted-foreground">
-                At MVSR Tax, we believe that tax planning isn't just about filing your 
+                At FynovaTax, we believe that tax planning isn't just about filing your 
                 returns—it's about taking control of your financial future. Our Tax 
                 Planning Services are designed to help you minimize your tax liability 
                 while maximizing your savings.
@@ -426,7 +426,7 @@ export default function TaxPlanningPage() {
                   Why Tax Planning Matters
                 </h3>
                 <p className="mt-3 text-sm text-muted-foreground">
-                  Tax planning with MVSR Tax means more than just filing your taxes—it's 
+                  Tax planning with FynovaTax means more than just filing your taxes—it's 
                   about making smart financial decisions that save you money in the long run.
                 </p>
                 
@@ -676,7 +676,7 @@ export default function TaxPlanningPage() {
               Start Planning Smarter for Tomorrow
             </h2>
             <p className="mx-auto mt-4 max-w-xl text-background/70">
-              Tax planning with MVSR Tax means more than just filing—it's about making 
+              Tax planning with FynovaTax means more than just filing—it's about making 
               smart financial decisions that save you money. With a focus on minimizing 
               liabilities and creating sustainable wealth, we're your partner in success.
             </p>
