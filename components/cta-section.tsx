@@ -10,7 +10,7 @@ export function CTASection() {
   const router = useRouter()
   return (
     <section className="relative overflow-hidden border-t border-border bg-foreground">
-      <div className="mx-auto max-w-6xl px-6 py-24 lg:px-8 lg:py-32">
+      <div className="mx-auto max-w-page px-6 py-24 lg:px-8 lg:py-32">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -19,7 +19,7 @@ export function CTASection() {
           className="flex flex-col items-center text-center"
         >
           {/* Headline */}
-          <h2 className="font-serif text-3xl leading-tight tracking-tight text-background sm:text-4xl lg:text-5xl">
+          <h2 className="text-3xl leading-tight text-background sm:text-4xl lg:text-5xl">
             Ready to take control of your finances?
           </h2>
 

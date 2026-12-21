@@ -387,7 +387,7 @@ export default function BusinessTaxPage() {
     <main>
       {/* Hero Section */}
       <section className="relative border-b border-border">
-        <div className="mx-auto max-w-6xl px-6 py-16 lg:px-8 lg:py-24">
+        <div className="mx-auto max-w-page px-6 py-16 lg:px-8 lg:py-24">
           {/* Breadcrumb */}
           <motion.div
             initial={{ opacity: 0, y: 10 }}
@@ -416,12 +416,12 @@ export default function BusinessTaxPage() {
                 Business Tax Services
               </p>
               
-              <h1 className="font-serif text-4xl leading-tight tracking-tight text-foreground sm:text-5xl">
+              <h1 className="text-4xl leading-tight text-foreground sm:text-5xl">
                 Stress-Free Filings,{" "}
                 <span className="text-primary">Maximum Savings</span>
               </h1>
               <p className="mt-6 text-lg leading-relaxed text-muted-foreground">
-                Navigating business taxes doesn't have to be a headache. MVSR Tax's 
+                Navigating business taxes doesn't have to be a headache. FynovaTax's 
                 Business Tax Filing Services are designed to take the stress out of 
                 tax season, ensuring that your returns are filed accurately, on time, 
                 and with maximum tax-saving opportunities.
@@ -453,8 +453,8 @@ export default function BusinessTaxPage() {
                 <div className="mb-4 flex size-12 items-center justify-center rounded-xl bg-primary/10">
                   <Building2 className="size-6 text-primary" />
                 </div>
-                <h3 className="font-serif text-lg text-foreground">
-                  Why Choose MVSR Tax?
+                <h3 className="text-lg text-foreground">
+                  Why Choose FynovaTax?
                 </h3>
                 <p className="mt-3 text-sm text-muted-foreground">
                   We take the complexity out of business tax filing, offering expert 
@@ -485,7 +485,7 @@ export default function BusinessTaxPage() {
 
       {/* Main Content */}
       <section className="relative">
-        <div className="mx-auto max-w-6xl px-6 py-20 lg:px-8 lg:py-28">
+        <div className="mx-auto max-w-page px-6 py-20 lg:px-8 lg:py-28">
           {/* Key Features */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -495,7 +495,7 @@ export default function BusinessTaxPage() {
             className="mb-20"
           >
             <div className="mb-12 max-w-2xl">
-              <h2 className="font-serif text-3xl tracking-tight text-foreground">
+              <h2 className="text-3xl text-foreground">
                 Key Features of Our Business Tax Filing Services
               </h2>
               <p className="mt-4 text-muted-foreground">
@@ -522,7 +522,7 @@ export default function BusinessTaxPage() {
                         </div>
                       </div>
                       <div className="flex-1">
-                        <h3 className="font-serif text-xl text-foreground">{feature.title}</h3>
+                        <h3 className="text-xl text-foreground">{feature.title}</h3>
                         <p className="mt-2 text-muted-foreground">{feature.description}</p>
                         <p className="mt-3 text-sm font-medium text-primary">{feature.highlight}</p>
                       </div>
@@ -548,7 +548,7 @@ export default function BusinessTaxPage() {
                   <div className="flex size-12 items-center justify-center rounded-xl bg-primary/10">
                     <Building2 className="size-6 text-primary" />
                   </div>
-                  <h3 className="font-serif text-xl text-foreground">
+                  <h3 className="text-xl text-foreground">
                     Business Tax Preparation for Corporations
                   </h3>
                 </div>
@@ -575,7 +575,7 @@ export default function BusinessTaxPage() {
                   <div className="flex size-12 items-center justify-center rounded-xl bg-primary/10">
                     <Users className="size-6 text-primary" />
                   </div>
-                  <h3 className="font-serif text-xl text-foreground">
+                  <h3 className="text-xl text-foreground">
                     Business Tax Preparation for Partnerships & LLCs
                   </h3>
                 </div>
@@ -607,7 +607,7 @@ export default function BusinessTaxPage() {
             className="mb-20"
           >
             <div className="mb-12 max-w-2xl">
-              <h2 className="font-serif text-3xl tracking-tight text-foreground">
+              <h2 className="text-3xl text-foreground">
                 What You Get
               </h2>
               <p className="mt-4 text-muted-foreground">
@@ -647,7 +647,7 @@ export default function BusinessTaxPage() {
             className="mb-20"
           >
             <div className="mb-12 max-w-2xl">
-              <h2 className="font-serif text-3xl tracking-tight text-foreground">
+              <h2 className="text-3xl text-foreground">
                 Our Process
               </h2>
               <p className="mt-4 text-muted-foreground">
@@ -666,7 +666,7 @@ export default function BusinessTaxPage() {
                   className="relative text-center"
                 >
                   <div className="mx-auto mb-4 flex size-16 items-center justify-center rounded-full border-2 border-primary bg-primary/10">
-                    <span className="font-serif text-xl text-primary">{step.number}</span>
+                    <span className="text-xl text-primary">{step.number}</span>
                   </div>
                   <h3 className="font-medium text-foreground">{step.title}</h3>
                   <p className="mt-2 text-sm text-muted-foreground">{step.description}</p>
@@ -685,7 +685,7 @@ export default function BusinessTaxPage() {
           >
             <div className="grid gap-12 lg:grid-cols-12 lg:gap-16">
               <div className="lg:col-span-4">
-                <h2 className="font-serif text-3xl tracking-tight text-foreground">
+                <h2 className="text-3xl text-foreground">
                   Frequently Asked Questions
                 </h2>
                 <p className="mt-4 text-muted-foreground">
@@ -719,7 +719,7 @@ export default function BusinessTaxPage() {
           >
             <div className="grid gap-12 lg:grid-cols-2 lg:gap-16">
               <div>
-                <h2 className="font-serif text-3xl tracking-tight text-foreground">
+                <h2 className="text-3xl text-foreground">
                   Need Business Tax Help?
                 </h2>
                 <p className="mt-4 text-muted-foreground">
@@ -750,7 +750,7 @@ export default function BusinessTaxPage() {
               </div>
 
               <div className="rounded-2xl border border-border bg-card p-8">
-                <h3 className="mb-6 font-serif text-lg text-foreground">Get Started Today</h3>
+                <h3 className="mb-6 text-lg text-foreground">Get Started Today</h3>
                 <ContactForm />
               </div>
             </div>
@@ -767,11 +767,11 @@ export default function BusinessTaxPage() {
             <div className="mx-auto mb-6 flex size-16 items-center justify-center rounded-2xl bg-background/10">
               <ClipboardCheck className="size-8 text-background" />
             </div>
-            <h2 className="font-serif text-3xl tracking-tight text-background">
+            <h2 className="text-3xl text-background">
               Hassle-Free Filing, Maximized Savings
             </h2>
             <p className="mx-auto mt-4 max-w-xl text-background/70">
-              Let MVSR Tax handle your business taxes with expert guidance, precise 
+              Let FynovaTax handle your business taxes with expert guidance, precise 
               filings, and a proactive approach to minimizing your tax liability. 
               Contact us today and let's start optimizing your tax filings for success!
             </p>

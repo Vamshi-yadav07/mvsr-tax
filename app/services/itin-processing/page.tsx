@@ -245,7 +245,7 @@ export default function ITINProcessingPage() {
     <main>
       {/* Hero Section */}
       <section className="relative border-b border-border">
-        <div className="mx-auto max-w-6xl px-6 py-16 lg:px-8 lg:py-24">
+        <div className="mx-auto max-w-page px-6 py-16 lg:px-8 lg:py-24">
           {/* Breadcrumb */}
           <motion.div
             initial={{ opacity: 0, y: 10 }}
@@ -275,7 +275,7 @@ export default function ITINProcessingPage() {
                 <span className="text-sm font-medium text-primary">IRS Certified Acceptance Agent</span>
               </div>
               
-              <h1 className="font-serif text-4xl leading-tight tracking-tight text-foreground sm:text-5xl">
+              <h1 className="text-4xl leading-tight text-foreground sm:text-5xl">
                 ITIN Processing Services
               </h1>
               <p className="mt-6 text-lg leading-relaxed text-muted-foreground">
@@ -284,7 +284,7 @@ export default function ITINProcessingPage() {
                 Social Security number (SSN). It's used for filing federal tax returns.
               </p>
               <p className="mt-4 text-muted-foreground">
-                MVSR Tax is an IRS-Certified Acceptance Agent (CAA), authorized to accept ITIN 
+                FynovaTax is an IRS-Certified Acceptance Agent (CAA), authorized to accept ITIN 
                 applications. As a CAA, we review your application documents and submit them 
                 directly to the IRS, saving you time and the hassle of mailing originals or 
                 visiting an IRS office.
@@ -322,7 +322,7 @@ export default function ITINProcessingPage() {
                 <div className="mb-6 flex size-16 items-center justify-center rounded-2xl bg-primary/10">
                   <BadgeCheck className="size-8 text-primary" />
                 </div>
-                <h3 className="font-serif text-xl text-foreground">
+                <h3 className="text-xl text-foreground">
                   Certified Acceptance Agent
                 </h3>
                 <p className="mt-3 text-sm text-muted-foreground">
@@ -354,7 +354,7 @@ export default function ITINProcessingPage() {
 
       {/* Main Content */}
       <section className="relative">
-        <div className="mx-auto max-w-6xl px-6 py-20 lg:px-8 lg:py-28">
+        <div className="mx-auto max-w-page px-6 py-20 lg:px-8 lg:py-28">
           {/* What We Offer */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -364,7 +364,7 @@ export default function ITINProcessingPage() {
             className="mb-20"
           >
             <div className="mb-12 max-w-2xl">
-              <h2 className="font-serif text-3xl tracking-tight text-foreground">
+              <h2 className="text-3xl text-foreground">
                 What We Offer
               </h2>
               <p className="mt-4 text-muted-foreground">
@@ -387,7 +387,7 @@ export default function ITINProcessingPage() {
                     <div className="mb-4 flex size-12 items-center justify-center rounded-xl bg-primary/10">
                       <Icon className="size-6 text-primary" />
                     </div>
-                    <h3 className="font-serif text-lg text-foreground">{service.title}</h3>
+                    <h3 className="text-lg text-foreground">{service.title}</h3>
                     <p className="mt-2 text-sm text-muted-foreground">{service.description}</p>
                   </motion.div>
                 )
@@ -404,7 +404,7 @@ export default function ITINProcessingPage() {
             className="mb-20"
           >
             <div className="mb-12 max-w-2xl">
-              <h2 className="font-serif text-3xl tracking-tight text-foreground">
+              <h2 className="text-3xl text-foreground">
                 Our Process
               </h2>
               <p className="mt-4 text-muted-foreground">
@@ -422,7 +422,7 @@ export default function ITINProcessingPage() {
                   transition={{ delay: index * 0.1, duration: 0.5 }}
                   className="relative"
                 >
-                  <span className="font-serif text-5xl text-primary/20">{step.number}</span>
+                  <span className="text-5xl text-primary/20">{step.number}</span>
                   <h3 className="mt-2 font-medium text-foreground">{step.title}</h3>
                   <p className="mt-2 text-sm text-muted-foreground">{step.description}</p>
                   
@@ -445,7 +445,7 @@ export default function ITINProcessingPage() {
           >
             <div className="grid gap-12 lg:grid-cols-2 lg:gap-16">
               <div>
-                <h2 className="font-serif text-3xl tracking-tight text-foreground">
+                <h2 className="text-3xl text-foreground">
                   Why is an ITIN Important?
                 </h2>
                 <p className="mt-4 text-muted-foreground">
@@ -462,7 +462,7 @@ export default function ITINProcessingPage() {
               </div>
 
               <div className="rounded-2xl border border-border bg-card p-8">
-                <h3 className="font-serif text-lg text-foreground">With an ITIN, you can:</h3>
+                <h3 className="text-lg text-foreground">With an ITIN, you can:</h3>
                 <ul className="mt-6 space-y-4">
                   {itinBenefits.map((benefit) => (
                     <li key={benefit} className="flex items-start gap-3">
@@ -486,8 +486,8 @@ export default function ITINProcessingPage() {
             className="mb-20"
           >
             <div className="mb-12 max-w-2xl">
-              <h2 className="font-serif text-3xl tracking-tight text-foreground">
-                Why Choose MVSR Tax
+              <h2 className="text-3xl text-foreground">
+                Why Choose FynovaTax
               </h2>
               <p className="mt-4 text-muted-foreground">
                 Trust our expertise to simplify your ITIN application process and ensure success.
@@ -525,7 +525,7 @@ export default function ITINProcessingPage() {
             transition={{ duration: 0.6 }}
             className="mb-20"
           >
-            <h2 className="mb-8 font-serif text-2xl tracking-tight text-foreground">
+            <h2 className="mb-8 text-2xl text-foreground">
               Related Services
             </h2>
             <div className="grid gap-4 sm:grid-cols-3">
@@ -560,7 +560,7 @@ export default function ITINProcessingPage() {
           >
             <div className="grid gap-12 lg:grid-cols-2 lg:gap-16">
               <div>
-                <h2 className="font-serif text-3xl tracking-tight text-foreground">
+                <h2 className="text-3xl text-foreground">
                   Questions About ITIN?
                 </h2>
                 <p className="mt-4 text-muted-foreground">
@@ -580,7 +580,7 @@ export default function ITINProcessingPage() {
               </div>
 
               <div className="rounded-2xl border border-border bg-card p-8">
-                <h3 className="mb-6 font-serif text-lg text-foreground">Send us a message</h3>
+                <h3 className="mb-6 text-lg text-foreground">Send us a message</h3>
                 <ContactForm />
               </div>
             </div>
@@ -597,7 +597,7 @@ export default function ITINProcessingPage() {
             <div className="mx-auto mb-6 flex size-16 items-center justify-center rounded-2xl bg-background/10">
               <BadgeCheck className="size-8 text-background" />
             </div>
-            <h2 className="font-serif text-3xl tracking-tight text-background">
+            <h2 className="text-3xl text-background">
               Ready to Apply for Your ITIN?
             </h2>
             <p className="mx-auto mt-4 max-w-xl text-background/70">

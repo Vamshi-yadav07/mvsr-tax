@@ -17,7 +17,7 @@ export function Hero() {
   const router = useRouter()
   return (
     <section className="relative overflow-hidden">
-      <div className="mx-auto max-w-6xl px-6 py-20 lg:px-8 lg:py-28">
+      <div className="mx-auto max-w-page px-6 py-20 lg:px-8 lg:py-28">
         <div className="grid items-center gap-16 lg:grid-cols-2 lg:gap-20">
           {/* Content */}
           <motion.div
@@ -32,7 +32,7 @@ export function Hero() {
             </p>
 
             {/* Title */}
-            <h1 className="font-serif text-4xl font-semibold leading-[1.1] tracking-tight text-foreground sm:text-5xl lg:text-6xl">
+            <h1 className="text-4xl font-semibold leading-[1.1] text-foreground sm:text-5xl lg:text-6xl">
               Financial clarity,{" "}
               <span className="text-primary">expertly delivered.</span>
             </h1>
@@ -68,7 +68,7 @@ export function Hero() {
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ delay: 0.4 + index * 0.1, duration: 0.5 }}
                 >
-                  <p className="font-serif text-3xl font-semibold tracking-tight text-foreground">
+                  <p className="text-3xl font-semibold text-foreground">
                     {stat.value}
                   </p>
                   <p className="mt-1 text-sm text-muted-foreground">{stat.label}</p>
@@ -103,7 +103,7 @@ export function Hero() {
               transition={{ delay: 0.6, duration: 0.5 }}
               className="absolute -left-8 bottom-12 hidden rounded-xl border border-border bg-card p-6 shadow-lg lg:block"
             >
-              <p className="font-serif text-3xl tracking-tight text-foreground">IRS</p>
+              <p className="text-3xl text-foreground">IRS</p>
               <p className="mt-1 text-sm text-muted-foreground">Enrolled Agent Certified</p>
             </motion.div>
           </motion.div>

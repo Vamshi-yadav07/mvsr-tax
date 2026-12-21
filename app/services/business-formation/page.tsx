@@ -352,7 +352,7 @@ export default function BusinessFormationPage() {
     <main>
       {/* Hero Section */}
       <section className="relative border-b border-border">
-        <div className="mx-auto max-w-6xl px-6 py-16 lg:px-8 lg:py-24">
+        <div className="mx-auto max-w-page px-6 py-16 lg:px-8 lg:py-24">
           {/* Breadcrumb */}
           <motion.div
             initial={{ opacity: 0, y: 10 }}
@@ -381,13 +381,13 @@ export default function BusinessFormationPage() {
                 Business Formation Services
               </p>
               
-              <h1 className="font-serif text-4xl leading-tight tracking-tight text-foreground sm:text-5xl">
+              <h1 className="text-4xl leading-tight text-foreground sm:text-5xl">
                 Building Your Dream,{" "}
                 <span className="text-primary">One Step at a Time</span>
               </h1>
               <p className="mt-6 text-lg leading-relaxed text-muted-foreground">
                 Starting a business is an exciting journey, but navigating the legal 
-                and financial complexities can be overwhelming. That's where MVSR Tax 
+                and financial complexities can be overwhelming. That's where FynovaTax 
                 steps in! Our expert Business Formation Services are designed to get 
                 your business up and running with ease.
               </p>
@@ -427,7 +427,7 @@ export default function BusinessFormationPage() {
                 <div className="mb-4 flex size-12 items-center justify-center rounded-xl bg-primary/10">
                   <Rocket className="size-6 text-primary" />
                 </div>
-                <h3 className="font-serif text-lg text-foreground">
+                <h3 className="text-lg text-foreground">
                   Your Trusted Partner
                 </h3>
                 <p className="mt-3 text-sm text-muted-foreground">
@@ -459,7 +459,7 @@ export default function BusinessFormationPage() {
 
       {/* Main Content */}
       <section className="relative">
-        <div className="mx-auto max-w-6xl px-6 py-20 lg:px-8 lg:py-28">
+        <div className="mx-auto max-w-page px-6 py-20 lg:px-8 lg:py-28">
           {/* Key Features */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -469,7 +469,7 @@ export default function BusinessFormationPage() {
             className="mb-20"
           >
             <div className="mb-12 max-w-2xl">
-              <h2 className="font-serif text-3xl tracking-tight text-foreground">
+              <h2 className="text-3xl text-foreground">
                 Key Features of Our Business Formation Services
               </h2>
               <p className="mt-4 text-muted-foreground">
@@ -491,13 +491,13 @@ export default function BusinessFormationPage() {
                   >
                     <div className="flex flex-col gap-6 lg:flex-row lg:items-start">
                       <div className="flex shrink-0 items-center gap-4">
-                        <span className="font-serif text-3xl text-primary/30">{feature.number}</span>
+                        <span className="text-3xl text-primary/30">{feature.number}</span>
                         <div className="flex size-12 items-center justify-center rounded-xl bg-primary/10 transition-colors group-hover:bg-primary">
                           <Icon className="size-6 text-primary transition-colors group-hover:text-primary-foreground" />
                         </div>
                       </div>
                       <div className="flex-1">
-                        <h3 className="font-serif text-xl text-foreground">{feature.title}</h3>
+                        <h3 className="text-xl text-foreground">{feature.title}</h3>
                         <p className="mt-2 text-muted-foreground">{feature.description}</p>
                         <p className="mt-3 text-sm font-medium text-primary">{feature.highlight}</p>
                       </div>
@@ -517,7 +517,7 @@ export default function BusinessFormationPage() {
             className="mb-20"
           >
             <div className="mb-12 max-w-2xl">
-              <h2 className="font-serif text-3xl tracking-tight text-foreground">
+              <h2 className="text-3xl text-foreground">
                 Choose the Right Business Structure
               </h2>
               <p className="mt-4 text-muted-foreground">
@@ -541,7 +541,7 @@ export default function BusinessFormationPage() {
                       <div className="flex size-12 items-center justify-center rounded-xl bg-primary/10">
                         <Icon className="size-6 text-primary" />
                       </div>
-                      <h3 className="font-serif text-xl text-foreground">{entity.title}</h3>
+                      <h3 className="text-xl text-foreground">{entity.title}</h3>
                     </div>
                     <p className="text-muted-foreground">{entity.description}</p>
                     <ul className="mt-4 space-y-2">
@@ -567,7 +567,7 @@ export default function BusinessFormationPage() {
             className="mb-20"
           >
             <div className="mb-12 max-w-2xl">
-              <h2 className="font-serif text-3xl tracking-tight text-foreground">
+              <h2 className="text-3xl text-foreground">
                 Our Process
               </h2>
               <p className="mt-4 text-muted-foreground">
@@ -586,7 +586,7 @@ export default function BusinessFormationPage() {
                   className="relative text-center"
                 >
                   <div className="mx-auto mb-4 flex size-16 items-center justify-center rounded-full border-2 border-primary bg-primary/10">
-                    <span className="font-serif text-xl text-primary">{step.number}</span>
+                    <span className="text-xl text-primary">{step.number}</span>
                   </div>
                   <h3 className="font-medium text-foreground">{step.title}</h3>
                   <p className="mt-2 text-sm text-muted-foreground">{step.description}</p>
@@ -606,12 +606,12 @@ export default function BusinessFormationPage() {
             <div className="rounded-2xl bg-muted/50 p-8 lg:p-12">
               <div className="grid gap-8 lg:grid-cols-2 lg:gap-12">
                 <div>
-                  <h2 className="font-serif text-3xl tracking-tight text-foreground">
-                    Why Choose MVSR Tax for Business Formation?
+                  <h2 className="text-3xl text-foreground">
+                    Why Choose FynovaTax for Business Formation?
                   </h2>
                   <p className="mt-4 text-muted-foreground">
                     Starting your business should be an exciting step forward, not a 
-                    daunting task. With MVSR Tax, you get expert advice, seamless 
+                    daunting task. With FynovaTax, you get expert advice, seamless 
                     paperwork handling, and strategic guidance—all designed to set 
                     you up for success.
                   </p>
@@ -651,7 +651,7 @@ export default function BusinessFormationPage() {
           >
             <div className="grid gap-12 lg:grid-cols-12 lg:gap-16">
               <div className="lg:col-span-4">
-                <h2 className="font-serif text-3xl tracking-tight text-foreground">
+                <h2 className="text-3xl text-foreground">
                   Frequently Asked Questions
                 </h2>
                 <p className="mt-4 text-muted-foreground">
@@ -685,12 +685,12 @@ export default function BusinessFormationPage() {
           >
             <div className="grid gap-12 lg:grid-cols-2 lg:gap-16">
               <div>
-                <h2 className="font-serif text-3xl tracking-tight text-foreground">
+                <h2 className="text-3xl text-foreground">
                   Ready to Start Your Business?
                 </h2>
                 <p className="mt-4 text-muted-foreground">
                   The first step to hassle-free business formation starts by reaching 
-                  out to one of our representatives. Let MVSR Tax turn your vision 
+                  out to one of our representatives. Let FynovaTax turn your vision 
                   into reality—efficiently, compliantly, and confidently.
                 </p>
 
@@ -716,7 +716,7 @@ export default function BusinessFormationPage() {
               </div>
 
               <div className="rounded-2xl border border-border bg-card p-8">
-                <h3 className="mb-6 font-serif text-lg text-foreground">Get Started Today</h3>
+                <h3 className="mb-6 text-lg text-foreground">Get Started Today</h3>
                 <ContactForm />
               </div>
             </div>
@@ -733,11 +733,11 @@ export default function BusinessFormationPage() {
             <div className="mx-auto mb-6 flex size-16 items-center justify-center rounded-2xl bg-background/10">
               <Rocket className="size-8 text-background" />
             </div>
-            <h2 className="font-serif text-3xl tracking-tight text-background">
+            <h2 className="text-3xl text-background">
               Turn Your Vision Into Reality
             </h2>
             <p className="mx-auto mt-4 max-w-xl text-background/70">
-              Starting your business should be an exciting step forward. With MVSR Tax, 
+              Starting your business should be an exciting step forward. With FynovaTax, 
               you get expert advice, seamless paperwork handling, and strategic guidance—all 
               designed to set you up for success. Contact us today!
             </p>

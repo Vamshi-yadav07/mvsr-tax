@@ -90,7 +90,7 @@ function ServiceCard({
         </div>
 
         {/* Title */}
-        <h3 className="font-serif text-xl tracking-tight text-foreground group-hover:text-primary">
+        <h3 className="text-xl text-foreground group-hover:text-primary">
           {service.title}
         </h3>
 
@@ -125,7 +125,7 @@ export default function ServicesPage() {
   return (
     <main>
       <section className="relative">
-        <div className="mx-auto max-w-6xl px-6 py-20 lg:px-8 lg:py-28">
+        <div className="mx-auto max-w-page px-6 py-20 lg:px-8 lg:py-28">
           {/* Header */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -136,7 +136,7 @@ export default function ServicesPage() {
             <p className="mb-4 text-sm font-medium uppercase tracking-[0.2em] text-muted-foreground">
               Our Services
             </p>
-            <h1 className="font-serif text-4xl leading-tight tracking-tight text-foreground sm:text-5xl">
+            <h1 className="text-4xl leading-tight text-foreground sm:text-5xl">
               Comprehensive tax & accounting solutions
             </h1>
             <p className="mt-6 text-lg leading-relaxed text-muted-foreground">
@@ -160,7 +160,7 @@ export default function ServicesPage() {
             transition={{ duration: 0.5 }}
             className="mt-20 rounded-2xl border border-border bg-muted/30 p-8 text-center sm:p-12"
           >
-            <h3 className="font-serif text-2xl tracking-tight text-foreground">
+            <h3 className="text-2xl text-foreground">
               Not sure which service you need?
             </h3>
             <p className="mt-3 text-muted-foreground">

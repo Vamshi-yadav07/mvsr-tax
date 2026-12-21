@@ -15,13 +15,13 @@ const reviews: Review[] = [
     id: 1,
     name: "Sarah Johnson",
     role: "Small Business Owner",
-    testimonial: "MVSR Tax transformed how I approach my business finances. Their expertise and personal attention made the entire process seamless.",
+    testimonial: "FynovaTax transformed how I approach my business finances. Their expertise and personal attention made the entire process seamless.",
   },
   {
     id: 2,
     name: "Michael Chen",
     role: "Tech Entrepreneur",
-    testimonial: "I was overwhelmed with tax complexities until I found MVSR. They saved me both time and significant money with their strategic approach.",
+    testimonial: "I was overwhelmed with tax complexities until I found FynovaTax. They saved me both time and significant money with their strategic approach.",
   },
   {
     id: 3,
@@ -45,7 +45,7 @@ const reviews: Review[] = [
     id: 6,
     name: "James Thompson",
     role: "Restaurant Owner",
-    testimonial: "Running a restaurant is demanding enough. MVSR handles all my tax needs with precision, letting me focus on my customers.",
+    testimonial: "Running a restaurant is demanding enough. FynovaTax handles all my tax needs with precision, letting me focus on my customers.",
   },
 ]
 
@@ -69,7 +69,7 @@ export function Reviews() {
 
   return (
     <section className="relative overflow-hidden border-t border-border py-24 lg:py-32">
-      <div className="mx-auto max-w-6xl px-6 lg:px-8">
+      <div className="mx-auto max-w-page px-6 lg:px-8">
         {/* Header */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -82,7 +82,7 @@ export function Reviews() {
             <p className="mb-4 text-sm font-medium uppercase tracking-[0.2em] text-muted-foreground">
               Testimonials
             </p>
-            <h2 className="font-serif text-3xl leading-tight tracking-tight text-foreground sm:text-4xl">
+            <h2 className="text-3xl leading-tight text-foreground sm:text-4xl">
               What our clients say
             </h2>
           </div>

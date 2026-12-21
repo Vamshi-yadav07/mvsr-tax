@@ -316,7 +316,7 @@ export default function FBARPage() {
     <main>
       {/* Hero Section */}
       <section className="relative border-b border-border">
-        <div className="mx-auto max-w-6xl px-6 py-16 lg:px-8 lg:py-24">
+        <div className="mx-auto max-w-page px-6 py-16 lg:px-8 lg:py-24">
           {/* Breadcrumb */}
           <motion.div
             initial={{ opacity: 0, y: 10 }}
@@ -345,11 +345,11 @@ export default function FBARPage() {
                 Foreign Account Reporting
               </p>
               
-              <h1 className="font-serif text-4xl leading-tight tracking-tight text-foreground sm:text-5xl">
+              <h1 className="text-4xl leading-tight text-foreground sm:text-5xl">
                 FBAR & FATCA Filing Services
               </h1>
               <p className="mt-6 text-lg leading-relaxed text-muted-foreground">
-                At MVSR Tax, we specialize in FBAR (Foreign Bank Account Reporting) and 
+                At FynovaTax, we specialize in FBAR (Foreign Bank Account Reporting) and 
                 FATCA (Foreign Account Tax Compliance Act) filing services, ensuring that 
                 U.S. taxpayers with foreign financial accounts comply with all IRS regulations.
               </p>
@@ -382,7 +382,7 @@ export default function FBARPage() {
                 <div className="mb-4 flex size-12 items-center justify-center rounded-xl bg-destructive/10">
                   <AlertTriangle className="size-6 text-destructive" />
                 </div>
-                <h3 className="font-serif text-lg text-foreground">
+                <h3 className="text-lg text-foreground">
                   Penalties for Non-Compliance
                 </h3>
                 <p className="mt-3 text-sm text-muted-foreground">
@@ -401,7 +401,7 @@ export default function FBARPage() {
 
       {/* Main Content */}
       <section className="relative">
-        <div className="mx-auto max-w-6xl px-6 py-20 lg:px-8 lg:py-28">
+        <div className="mx-auto max-w-page px-6 py-20 lg:px-8 lg:py-28">
           {/* Who Must File */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -412,7 +412,7 @@ export default function FBARPage() {
           >
             <div className="grid gap-12 lg:grid-cols-2 lg:gap-16">
               <div>
-                <h2 className="font-serif text-3xl tracking-tight text-foreground">
+                <h2 className="text-3xl text-foreground">
                   Who Must File an FBAR?
                 </h2>
                 <p className="mt-4 text-muted-foreground">
@@ -444,7 +444,7 @@ export default function FBARPage() {
             className="mb-20"
           >
             <div className="mb-12 max-w-2xl">
-              <h2 className="font-serif text-3xl tracking-tight text-foreground">
+              <h2 className="text-3xl text-foreground">
                 What We Offer
               </h2>
               <p className="mt-4 text-muted-foreground">
@@ -484,7 +484,7 @@ export default function FBARPage() {
             className="mb-20"
           >
             <div className="mb-12 max-w-2xl">
-              <h2 className="font-serif text-3xl tracking-tight text-foreground">
+              <h2 className="text-3xl text-foreground">
                 Our Process
               </h2>
               <p className="mt-4 text-muted-foreground">
@@ -502,7 +502,7 @@ export default function FBARPage() {
                   transition={{ delay: index * 0.1, duration: 0.5 }}
                   className="flex gap-6 rounded-xl border border-border bg-card p-6"
                 >
-                  <span className="shrink-0 font-serif text-3xl text-primary/30">{step.number}</span>
+                  <span className="shrink-0 text-3xl text-primary/30">{step.number}</span>
                   <div>
                     <h3 className="font-medium text-foreground">{step.title}</h3>
                     <p className="mt-1 text-sm text-muted-foreground">{step.description}</p>
@@ -521,8 +521,8 @@ export default function FBARPage() {
             className="mb-20"
           >
             <div className="mb-12 max-w-2xl">
-              <h2 className="font-serif text-3xl tracking-tight text-foreground">
-                Why Choose MVSR Tax for FBAR
+              <h2 className="text-3xl text-foreground">
+                Why Choose FynovaTax for FBAR
               </h2>
               <p className="mt-4 text-muted-foreground">
                 Expert guidance for your international tax compliance needs.
@@ -566,7 +566,7 @@ export default function FBARPage() {
           >
             <div className="grid gap-12 lg:grid-cols-12 lg:gap-16">
               <div className="lg:col-span-4">
-                <h2 className="font-serif text-3xl tracking-tight text-foreground">
+                <h2 className="text-3xl text-foreground">
                   Frequently Asked Questions
                 </h2>
                 <p className="mt-4 text-muted-foreground">
@@ -600,7 +600,7 @@ export default function FBARPage() {
           >
             <div className="grid gap-12 lg:grid-cols-2 lg:gap-16">
               <div>
-                <h2 className="font-serif text-3xl tracking-tight text-foreground">
+                <h2 className="text-3xl text-foreground">
                   Need FBAR Filing Help?
                 </h2>
                 <p className="mt-4 text-muted-foreground">
@@ -634,7 +634,7 @@ export default function FBARPage() {
               </div>
 
               <div className="rounded-2xl border border-border bg-card p-8">
-                <h3 className="mb-6 font-serif text-lg text-foreground">Send us a message</h3>
+                <h3 className="mb-6 text-lg text-foreground">Send us a message</h3>
                 <ContactForm />
               </div>
             </div>
@@ -651,11 +651,11 @@ export default function FBARPage() {
             <div className="mx-auto mb-6 flex size-16 items-center justify-center rounded-2xl bg-background/10">
               <Globe className="size-8 text-background" />
             </div>
-            <h2 className="font-serif text-3xl tracking-tight text-background">
+            <h2 className="text-3xl text-background">
               Stay Compliant with Your Foreign Accounts
             </h2>
             <p className="mx-auto mt-4 max-w-xl text-background/70">
-              With MVSR Tax, you can have peace of mind knowing your international 
+              With FynovaTax, you can have peace of mind knowing your international 
               financial matters are in expert hands. We provide tailored solutions 
               to keep you compliant while minimizing risks.
             </p>

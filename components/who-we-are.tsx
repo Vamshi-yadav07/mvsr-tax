@@ -18,7 +18,7 @@ const capabilities = [
 export function WhoWeAre() {
   return (
     <section id="about" className="relative overflow-hidden border-t border-border">
-      <div className="mx-auto max-w-6xl px-6 py-24 lg:px-8 lg:py-32">
+      <div className="mx-auto max-w-page px-6 py-24 lg:px-8 lg:py-32">
         <div className="grid items-center gap-16 lg:grid-cols-12 lg:gap-20">
           {/* Image */}
           <motion.div
@@ -45,7 +45,7 @@ export function WhoWeAre() {
               transition={{ delay: 0.3, duration: 0.5 }}
               className="absolute -bottom-6 -right-6 rounded-xl border border-border bg-card p-6 shadow-lg"
             >
-              <p className="font-serif text-4xl tracking-tight text-foreground">6+</p>
+              <p className="text-4xl text-foreground">6+</p>
               <p className="mt-1 text-sm text-muted-foreground">Years of Excellence</p>
             </motion.div>
           </motion.div>
@@ -64,14 +64,14 @@ export function WhoWeAre() {
             </p>
 
             {/* Title */}
-            <h2 className="font-serif text-3xl leading-tight tracking-tight text-foreground sm:text-4xl lg:text-5xl">
+            <h2 className="text-3xl leading-tight text-foreground sm:text-4xl lg:text-5xl">
               Your trusted partner in{" "}
               <span className="text-primary">financial success</span>
             </h2>
 
             {/* Description */}
             <p className="mt-6 text-lg leading-relaxed text-muted-foreground">
-              MVSR Tax Services is a certified IRS Enrolled Agent practice, 
+              FynovaTax Services is a certified IRS Enrolled Agent practice, 
               delivering expert financial solutions with a personal touch. 
               We believe in building lasting relationships founded on trust, 
               transparency, and results.

@@ -25,8 +25,9 @@ export function StickyButtons() {
   const [isHoveredExpert, setIsHoveredExpert] = useState(false)
 
   const handleWhatsAppClick = () => {
-    // Replace with your WhatsApp number
-    window.open("https://wa.me/8074807355?text=Hi Ramlal! I want to know more about your services.", "_blank")
+    // WhatsApp number in international format (country code 91 + number, digits only)
+    const message = encodeURIComponent("Hi FynovaTax! I want to know more about your services.")
+    window.open(`https://wa.me/919110374672?text=${message}`, "_blank", "noopener,noreferrer")
   }
 
   const handleExpertClick = () => {

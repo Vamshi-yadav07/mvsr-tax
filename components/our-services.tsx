@@ -79,12 +79,12 @@ function ServiceCard({
       >
         <div className="flex items-start justify-between gap-8">
           <div className="flex flex-1 flex-col gap-4 sm:flex-row sm:items-start sm:gap-8">
-            <span className="shrink-0 font-serif text-sm text-muted-foreground">
+            <span className="shrink-0 text-sm text-muted-foreground">
               {service.number}
             </span>
 
             <div className="flex-1">
-              <h3 className="font-serif text-xl tracking-tight text-foreground transition-colors group-hover:text-primary sm:text-2xl">
+              <h3 className="text-xl text-foreground transition-colors group-hover:text-primary sm:text-2xl">
                 {service.title}
               </h3>
               <p className="mt-2 max-w-md text-sm leading-relaxed text-muted-foreground">
@@ -109,7 +109,7 @@ function ServiceCard({
 export function OurServices() {
   return (
     <section id="services" className="relative overflow-hidden bg-muted/30">
-      <div className="mx-auto max-w-6xl px-6 py-24 lg:px-8 lg:py-32">
+      <div className="mx-auto max-w-page px-6 py-24 lg:px-8 lg:py-32">
         {/* Header */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -121,7 +121,7 @@ export function OurServices() {
           <p className="mb-4 text-sm font-medium uppercase tracking-[0.2em] text-muted-foreground">
             Our Services
           </p>
-          <h2 className="font-serif text-3xl leading-tight tracking-tight text-foreground sm:text-4xl lg:text-5xl">
+          <h2 className="text-3xl leading-tight text-foreground sm:text-4xl lg:text-5xl">
             Comprehensive solutions for{" "}
             <span className="text-primary">every need</span>
           </h2>
