@@ -17,8 +17,8 @@ const services = [
   { name: "Individual Tax", href: "/services/individual-tax" },
   { name: "Business Tax", href: "/services/business-tax" },
   { name: "Tax Planning", href: "/services/tax-planning" },
-  { name: "ITIN Processing", href: "/services/itin" },
-  { name: "Bookkeeping", href: "/services/bookkeeping" },
+  { name: "ITIN Processing", href: "/services/itin-processing" },
+  { name: "Bookkeeping", href: "/services/payroll-bookkeeping" },
 ]
 
 const legal = [
@@ -30,7 +30,7 @@ export function Footer() {
   return (
     <footer className="border-t border-border bg-muted/30">
       {/* Main Footer */}
-      <div className="mx-auto max-w-6xl px-6 py-16 lg:px-8 lg:py-20">
+      <div className="mx-auto max-w-page px-6 py-16 lg:px-8 lg:py-20">
         <div className="grid gap-12 lg:grid-cols-12 lg:gap-8">
           {/* Brand Column */}
           <motion.div
@@ -149,7 +149,7 @@ export function Footer() {
 
       {/* Bottom Bar */}
       <div className="border-t border-border">
-        <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 px-6 py-6 sm:flex-row lg:px-8">
+        <div className="mx-auto flex max-w-page flex-col items-center justify-between gap-4 px-6 py-6 sm:flex-row lg:px-8">
           <p className="text-sm text-muted-foreground">
             © {new Date().getFullYear()} FynovaTax. All rights reserved.
           </p>

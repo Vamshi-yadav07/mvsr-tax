@@ -67,7 +67,7 @@ export function Navbar() {
             : "border-transparent bg-background"
         )}
       >
-        <div className="mx-auto flex h-20 max-w-6xl items-center justify-between px-6 lg:px-8">
+        <div className="mx-auto flex h-20 max-w-page items-center justify-between px-6 lg:px-8">
           {/* Logo */}
           <Link href="/" className="group flex" aria-label="FynovaTax home">
             <Logo />

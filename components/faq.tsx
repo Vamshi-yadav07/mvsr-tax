@@ -198,14 +198,14 @@ function FAQCategorySection({
       {/* Category Header */}
       <div className="mb-8 flex items-start justify-between gap-8">
         <div>
-          <h2 className="font-serif text-2xl tracking-tight text-foreground sm:text-3xl">
+          <h2 className="text-2xl text-foreground sm:text-3xl">
             {category.title}
           </h2>
           <p className="mt-2 text-muted-foreground">
             {category.description}
           </p>
         </div>
-        <span className="shrink-0 font-serif text-sm text-muted-foreground">
+        <span className="shrink-0 text-sm text-muted-foreground">
           {category.faqs.length} questions
         </span>
       </div>
@@ -240,7 +240,7 @@ export function FAQ() {
           <p className="mb-4 text-sm font-medium uppercase tracking-[0.2em] text-muted-foreground">
             FAQ
           </p>
-          <h1 className="font-serif text-4xl leading-tight tracking-tight text-foreground sm:text-5xl">
+          <h1 className="text-4xl leading-tight text-foreground sm:text-5xl">
             Frequently Asked Questions
           </h1>
           <p className="mt-6 max-w-2xl text-lg leading-relaxed text-muted-foreground">
@@ -272,7 +272,7 @@ export function FAQ() {
           transition={{ duration: 0.5 }}
           className="mt-20 rounded-2xl border border-border bg-muted/30 p-8 text-center sm:p-12"
         >
-          <h3 className="font-serif text-2xl tracking-tight text-foreground">
+          <h3 className="text-2xl text-foreground">
             Still have questions?
           </h3>
           <p className="mt-3 text-muted-foreground">

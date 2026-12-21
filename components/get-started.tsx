@@ -156,7 +156,7 @@ export default function GetStarted() {
 
   return (
     <section className="relative">
-      <div className="mx-auto max-w-6xl px-6 py-20 lg:px-8 lg:py-28">
+      <div className="mx-auto max-w-page px-6 py-20 lg:px-8 lg:py-28">
         <div className="grid gap-16 lg:grid-cols-12 lg:gap-20">
           {/* Left Column - Info */}
           <motion.div
@@ -168,7 +168,7 @@ export default function GetStarted() {
             <p className="mb-4 text-sm font-medium uppercase tracking-[0.2em] text-muted-foreground">
               Contact Us
             </p>
-            <h1 className="font-serif text-4xl leading-tight tracking-tight text-foreground sm:text-5xl">
+            <h1 className="text-4xl leading-tight text-foreground sm:text-5xl">
               Let's get started
             </h1>
             <p className="mt-6 text-lg leading-relaxed text-muted-foreground">
@@ -236,7 +236,7 @@ export default function GetStarted() {
                   <span className="flex size-16 items-center justify-center rounded-full bg-primary/10">
                     <Check className="size-8 text-primary" />
                   </span>
-                  <h3 className="mt-6 font-serif text-2xl text-foreground">
+                  <h3 className="mt-6 text-2xl text-foreground">
                     Thank you!
                   </h3>
                   <p className="mt-2 text-muted-foreground">
@@ -246,7 +246,7 @@ export default function GetStarted() {
               ) : (
                 <>
                   <div className="mb-8">
-                    <h2 className="font-serif text-xl text-foreground">
+                    <h2 className="text-xl text-foreground">
                       Send us a message
                     </h2>
                     <p className="mt-1 text-sm text-muted-foreground">

@@ -8,7 +8,7 @@ const MUTED = "#78716c";
 const BORDER = "#e7e5e4";
 const PAGE_BG = "#f5f4f1";
 const FONT =
-    "'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif";
+    "Poppins, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif";
 
 export function escapeHtml(value: unknown): string {
     return String(value ?? "")
@@ -35,6 +35,7 @@ function layout(opts: {
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
 <title>${opts.title}</title>
 </head>
 <body style="margin:0;padding:0;background-color:${PAGE_BG};-webkit-text-size-adjust:100%;">
@@ -48,9 +49,9 @@ function layout(opts: {
           <td style="background-color:${BRAND};padding:24px 32px;">
             <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
               <tr>
-                <td style="font-family:${FONT};font-size:20px;font-weight:700;color:#ffffff;letter-spacing:-0.2px;">Fynova<span style="color:#8fd6ad;">Tax</span></td>
+                <td style="font-family:${FONT};font-size:20px;font-weight:500;color:#ffffff;letter-spacing:-0.2px;">Fynova<span style="color:#8fd6ad;font-weight:400;">Tax</span></td>
                 <td align="right" style="font-family:${FONT};">
-                  <span style="display:inline-block;background-color:rgba(255,255,255,0.14);color:#ffffff;font-size:11px;font-weight:600;letter-spacing:0.6px;text-transform:uppercase;padding:6px 10px;border-radius:999px;">${opts.badge}</span>
+                  <span style="display:inline-block;background-color:rgba(255,255,255,0.14);color:#ffffff;font-size:11px;font-weight:500;letter-spacing:0.6px;text-transform:uppercase;padding:6px 10px;border-radius:999px;">${opts.badge}</span>
                 </td>
               </tr>
             </table>
@@ -59,7 +60,7 @@ function layout(opts: {
         <!-- Title -->
         <tr>
           <td style="padding:32px 32px 8px 32px;font-family:${FONT};">
-            <h1 style="margin:0;font-size:22px;line-height:1.3;font-weight:700;color:${INK};">${opts.title}</h1>
+            <h1 style="margin:0;font-size:22px;line-height:1.3;font-weight:500;color:${INK};">${opts.title}</h1>
             <p style="margin:8px 0 0 0;font-size:14px;line-height:1.6;color:${MUTED};">${opts.intro}</p>
           </td>
         </tr>
@@ -88,12 +89,12 @@ function detailsTable(rows: Row[]): string {
         .map((row, i) => {
             const value = row.value
                 ? row.href
-                    ? `<a href="${row.href}" style="color:${BRAND};text-decoration:none;font-weight:600;">${row.value}</a>`
+                    ? `<a href="${row.href}" style="color:${BRAND};text-decoration:none;font-weight:500;">${row.value}</a>`
                     : row.value
                 : `<span style="color:${MUTED};">Not provided</span>`;
             const border = i < rows.length - 1 ? `border-bottom:1px solid ${BORDER};` : "";
             return `<tr>
-              <td style="padding:14px 16px;${border}font-size:12px;font-weight:600;letter-spacing:0.4px;text-transform:uppercase;color:${MUTED};width:110px;vertical-align:top;">${row.label}</td>
+              <td style="padding:14px 16px;${border}font-size:12px;font-weight:500;letter-spacing:0.4px;text-transform:uppercase;color:${MUTED};width:110px;vertical-align:top;">${row.label}</td>
               <td style="padding:14px 16px;${border}font-size:15px;color:${INK};word-break:break-word;">${value}</td>
             </tr>`;
         })
@@ -105,7 +106,7 @@ function button(href: string, label: string): string {
     return `<table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin-top:24px;">
       <tr>
         <td style="background-color:${BRAND};border-radius:8px;">
-          <a href="${href}" style="display:inline-block;padding:12px 22px;font-family:${FONT};font-size:14px;font-weight:600;color:#ffffff;text-decoration:none;">${label}</a>
+          <a href="${href}" style="display:inline-block;padding:12px 22px;font-family:${FONT};font-size:14px;font-weight:500;color:#ffffff;text-decoration:none;">${label}</a>
         </td>
       </tr>
     </table>`;
@@ -126,7 +127,7 @@ export function contactFormEmail(input: {
     const firstName = name.split(" ")[0] || "them";
 
     const messageBlock = message
-        ? `<p style="margin:24px 0 8px 0;font-size:12px;font-weight:600;letter-spacing:0.4px;text-transform:uppercase;color:${MUTED};">Message</p>
+        ? `<p style="margin:24px 0 8px 0;font-size:12px;font-weight:500;letter-spacing:0.4px;text-transform:uppercase;color:${MUTED};">Message</p>
            <div style="background-color:${BRAND_LIGHT};border-left:3px solid ${BRAND};border-radius:6px;padding:16px 18px;font-size:15px;line-height:1.65;color:${INK};white-space:pre-wrap;word-break:break-word;">${message}</div>`
         : "";
 
@@ -135,7 +136,7 @@ export function contactFormEmail(input: {
         badge: "New inquiry",
         title: name ? `${name} wants to get in touch` : "New contact form submission",
         intro: service
-            ? `A new inquiry about <strong style="color:${INK};">${service}</strong> came in through the website.`
+            ? `A new inquiry about <strong style="color:${INK};font-weight:500;">${service}</strong> came in through the website.`
             : "A new inquiry came in through the website.",
         body:
             detailsTable([

@@ -45,7 +45,7 @@ function BlogCard({
           <p className="mb-2 text-xs font-medium uppercase tracking-[0.15em] text-primary">
             {post.category}
           </p>
-          <h3 className={`font-serif tracking-tight text-foreground transition-colors group-hover:text-primary ${isFeature ? "text-2xl lg:text-3xl" : "text-xl"}`}>
+          <h3 className={`text-foreground transition-colors group-hover:text-primary ${isFeature ? "text-2xl lg:text-3xl" : "text-xl"}`}>
             {post.title}
           </h3>
           <p className="mt-3 text-sm leading-relaxed text-muted-foreground line-clamp-2">
@@ -64,7 +64,7 @@ function BlogCard({
 export function BlogSection() {
   return (
     <section id="insights" className="relative overflow-hidden border-t border-border bg-muted/30">
-      <div className="mx-auto max-w-6xl px-6 py-24 lg:px-8 lg:py-32">
+      <div className="mx-auto max-w-page px-6 py-24 lg:px-8 lg:py-32">
         {/* Header */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -77,7 +77,7 @@ export function BlogSection() {
             <p className="mb-4 text-sm font-medium uppercase tracking-[0.2em] text-muted-foreground">
               Insights
             </p>
-            <h2 className="font-serif text-3xl leading-tight tracking-tight text-foreground sm:text-4xl">
+            <h2 className="text-3xl leading-tight text-foreground sm:text-4xl">
               Latest from our blog
             </h2>
           </div>

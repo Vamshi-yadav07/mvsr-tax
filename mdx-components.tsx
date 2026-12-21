@@ -3,17 +3,17 @@ import type { MDXComponents } from "mdx/types"
 export function useMDXComponents(components: MDXComponents): MDXComponents {
     return {
         h1: ({ children }) => (
-            <h1 className="mt-10 mb-4 text-3xl font-semibold tracking-tight text-foreground">
+            <h1 className="mt-10 mb-4 text-3xl font-semibold text-foreground">
                 {children}
             </h1>
         ),
         h2: ({ children }) => (
-            <h2 className="mt-10 mb-4 text-2xl font-semibold tracking-tight text-foreground">
+            <h2 className="mt-10 mb-4 text-2xl font-semibold text-foreground">
                 {children}
             </h2>
         ),
         h3: ({ children }) => (
-            <h3 className="mt-8 mb-3 text-xl font-semibold tracking-tight text-foreground">
+            <h3 className="mt-8 mb-3 text-xl font-semibold text-foreground">
                 {children}
             </h3>
         ),

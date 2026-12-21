@@ -52,7 +52,7 @@ export default function BlogDetailClient({
                                 </span>
                             </div>
 
-                            <h1 className="mt-4 text-3xl font-semibold leading-tight tracking-tight text-foreground sm:text-4xl">
+                            <h1 className="mt-4 text-3xl font-semibold leading-tight text-foreground sm:text-4xl">
                                 {blog.title}
                             </h1>
                             <p className="mt-4 text-lg text-muted-foreground">
@@ -98,7 +98,7 @@ export default function BlogDetailClient({
                 {/* CTA */}
                 <section className="border-t border-border bg-muted/30 py-16">
                     <div className="mx-auto max-w-3xl px-6 text-center lg:px-8">
-                        <h2 className="text-2xl font-semibold tracking-tight text-foreground">
+                        <h2 className="text-2xl font-semibold text-foreground">
                             Need Expert Tax Guidance?
                         </h2>
                         <p className="mt-3 text-muted-foreground">
@@ -124,8 +124,8 @@ export default function BlogDetailClient({
 
                 {/* Related Articles */}
                 <section className="border-t border-border py-16">
-                    <div className="mx-auto max-w-6xl px-6 lg:px-8">
-                        <h2 className="mb-8 text-2xl font-semibold tracking-tight text-foreground">
+                    <div className="mx-auto max-w-page px-6 lg:px-8">
+                        <h2 className="mb-8 text-2xl font-semibold text-foreground">
                             Related Articles
                         </h2>
                         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">

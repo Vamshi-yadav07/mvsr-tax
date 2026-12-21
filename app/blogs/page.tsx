@@ -61,7 +61,7 @@ export default function BlogsPage() {
             <main className="min-h-screen bg-background">
                 {/* Hero */}
                 <section className="border-b border-border bg-muted/30 pt-32 pb-16">
-                    <div className="mx-auto max-w-6xl px-6 lg:px-8">
+                    <div className="mx-auto max-w-page px-6 lg:px-8">
                         <motion.div
                             initial={{ opacity: 0, y: 20 }}
                             animate={{ opacity: 1, y: 0 }}
@@ -83,7 +83,7 @@ export default function BlogsPage() {
                             <p className="mb-4 text-sm font-medium uppercase tracking-[0.2em] text-muted-foreground">
                                 Insights & Resources
                             </p>
-                            <h1 className="text-4xl font-semibold leading-tight tracking-tight text-foreground sm:text-5xl">
+                            <h1 className="text-4xl font-semibold leading-tight text-foreground sm:text-5xl">
                                 Our Blog
                             </h1>
                             <p className="mt-4 max-w-2xl text-lg text-muted-foreground">
@@ -96,7 +96,7 @@ export default function BlogsPage() {
 
                 {/* Articles */}
                 <section className="py-16">
-                    <div className="mx-auto max-w-6xl px-6 lg:px-8">
+                    <div className="mx-auto max-w-page px-6 lg:px-8">
                         <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
                             {blogs.map((blog, index) => (
                                 <motion.div
@@ -160,7 +160,7 @@ export default function BlogsPage() {
 
                 {/* Newsletter CTA */}
                 <section className="py-20">
-                    <div className="mx-auto max-w-6xl px-6 lg:px-8">
+                    <div className="mx-auto max-w-page px-6 lg:px-8">
                         <motion.div
                             initial={{ opacity: 0, y: 20 }}
                             whileInView={{ opacity: 1, y: 0 }}
@@ -168,7 +168,7 @@ export default function BlogsPage() {
                             transition={{ duration: 0.6 }}
                             className="rounded-2xl bg-primary px-8 py-16 text-center text-primary-foreground"
                         >
-                            <h2 className="text-3xl font-semibold tracking-tight">
+                            <h2 className="text-3xl font-semibold">
                                 Stay Informed
                             </h2>
                             <p className="mx-auto mt-4 max-w-lg text-primary-foreground/70">

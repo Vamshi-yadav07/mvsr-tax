@@ -143,7 +143,7 @@ export function ContactForm() {
 
   return (
     <section className="relative overflow-hidden bg-muted/30">
-      <div className="mx-auto max-w-6xl px-6 py-24 lg:px-8 lg:py-32">
+      <div className="mx-auto max-w-page px-6 py-24 lg:px-8 lg:py-32">
         <div className="grid gap-16 lg:grid-cols-12 lg:gap-20">
           {/* Left Column - Info */}
           <motion.div
@@ -156,7 +156,7 @@ export function ContactForm() {
             <p className="mb-4 text-sm font-medium uppercase tracking-[0.2em] text-muted-foreground">
               Get in Touch
             </p>
-            <h2 className="font-serif text-3xl leading-tight tracking-tight text-foreground sm:text-4xl">
+            <h2 className="text-3xl leading-tight text-foreground sm:text-4xl">
               Let's start a conversation
             </h2>
             <p className="mt-6 text-muted-foreground leading-relaxed">
@@ -215,7 +215,7 @@ export function ContactForm() {
                   <span className="flex size-16 items-center justify-center rounded-full bg-primary/10">
                     <Check className="size-8 text-primary" />
                   </span>
-                  <h3 className="mt-6 font-serif text-2xl text-foreground">
+                  <h3 className="mt-6 text-2xl text-foreground">
                     Message Sent
                   </h3>
                   <p className="mt-2 text-muted-foreground">

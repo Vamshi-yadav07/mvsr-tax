@@ -20,11 +20,11 @@ export function Logo({ className }: { className?: string }) {
   return (
     <span className={cn("inline-flex items-center gap-2.5", className)}>
       <LogoMark className="transition-transform duration-300 group-hover:-rotate-6" />
-      <span className="flex items-baseline gap-0.5">
-        <span className="font-serif text-2xl tracking-tight text-foreground">
+      <span className="flex items-baseline">
+        <span className="text-2xl font-semibold tracking-tight text-foreground">
           Fynova
         </span>
-        <span className="text-lg font-semibold tracking-tight text-primary">
+        <span className="text-2xl font-normal tracking-tight text-primary">
           Tax
         </span>
       </span>

@@ -159,7 +159,7 @@ export default function IndividualTaxPage() {
     <main>
       {/* Hero Section */}
       <section className="relative border-b border-border">
-        <div className="mx-auto max-w-6xl px-6 py-16 lg:px-8 lg:py-24">
+        <div className="mx-auto max-w-page px-6 py-16 lg:px-8 lg:py-24">
           {/* Breadcrumb */}
           <motion.div
             initial={{ opacity: 0, y: 10 }}
@@ -187,7 +187,7 @@ export default function IndividualTaxPage() {
               <p className="mb-4 text-sm font-medium uppercase tracking-[0.2em] text-primary">
                 Individual Tax Services
               </p>
-              <h1 className="font-serif text-4xl leading-tight tracking-tight text-foreground sm:text-5xl">
+              <h1 className="text-4xl leading-tight text-foreground sm:text-5xl">
                 Individual Tax Preparation Services
               </h1>
               <p className="mt-6 text-lg leading-relaxed text-muted-foreground">
@@ -219,7 +219,7 @@ export default function IndividualTaxPage() {
               className="lg:col-span-5"
             >
               <div className="rounded-2xl border border-border bg-card p-8">
-                <h3 className="font-serif text-lg text-foreground">Quick Links</h3>
+                <h3 className="text-lg text-foreground">Quick Links</h3>
                 <div className="mt-6 space-y-3">
                   {[
                     { label: "Documents Required", href: "#documents" },
@@ -248,7 +248,7 @@ export default function IndividualTaxPage() {
 
       {/* Main Content */}
       <section className="relative">
-        <div className="mx-auto max-w-6xl px-6 py-20 lg:px-8 lg:py-28">
+        <div className="mx-auto max-w-page px-6 py-20 lg:px-8 lg:py-28">
           {/* About Section */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -258,7 +258,7 @@ export default function IndividualTaxPage() {
             className="mb-20"
           >
             <div className="max-w-3xl">
-              <h2 className="font-serif text-3xl tracking-tight text-foreground">
+              <h2 className="text-3xl text-foreground">
                 Our Areas of Expertise
               </h2>
               <p className="mt-4 text-muted-foreground">
@@ -295,7 +295,7 @@ export default function IndividualTaxPage() {
             transition={{ duration: 0.6 }}
             className="mb-20"
           >
-            <h2 className="font-serif text-3xl tracking-tight text-foreground">
+            <h2 className="text-3xl text-foreground">
               What We Offer
             </h2>
             <p className="mt-4 max-w-2xl text-muted-foreground">
@@ -318,7 +318,7 @@ export default function IndividualTaxPage() {
                     ) : (
                       <Globe className="size-6 text-primary" />
                     )}
-                    <h3 className="font-serif text-xl text-foreground">{category.title}</h3>
+                    <h3 className="text-xl text-foreground">{category.title}</h3>
                   </div>
                   <ul className="space-y-3">
                     {category.items.map((item) => (
@@ -341,7 +341,7 @@ export default function IndividualTaxPage() {
             transition={{ duration: 0.6 }}
             className="mb-20"
           >
-            <h2 className="font-serif text-3xl tracking-tight text-foreground">
+            <h2 className="text-3xl text-foreground">
               How We Do It
             </h2>
             <p className="mt-4 max-w-2xl text-muted-foreground">
@@ -363,7 +363,7 @@ export default function IndividualTaxPage() {
                     <div className="mb-4 flex size-12 items-center justify-center rounded-xl bg-primary/10">
                       <Icon className="size-6 text-primary" />
                     </div>
-                    <span className="absolute right-0 top-0 font-serif text-4xl text-muted/50">
+                    <span className="absolute right-0 top-0 text-4xl text-muted/50">
                       {String(index + 1).padStart(2, "0")}
                     </span>
                     <h3 className="font-medium text-foreground">{step.title}</h3>
@@ -382,7 +382,7 @@ export default function IndividualTaxPage() {
             transition={{ duration: 0.6 }}
             className="mb-20"
           >
-            <h2 className="font-serif text-3xl tracking-tight text-foreground">
+            <h2 className="text-3xl text-foreground">
               Why Choose FynovaTax
             </h2>
             <p className="mt-4 max-w-2xl text-muted-foreground">
@@ -422,7 +422,7 @@ export default function IndividualTaxPage() {
             transition={{ duration: 0.6 }}
             className="mb-20 scroll-mt-24"
           >
-            <h2 className="font-serif text-3xl tracking-tight text-foreground">
+            <h2 className="text-3xl text-foreground">
               Documents Required
             </h2>
             <p className="mt-4 max-w-2xl text-muted-foreground">
@@ -431,7 +431,7 @@ export default function IndividualTaxPage() {
 
             <div className="mt-10 grid gap-8 lg:grid-cols-2">
               <div className="rounded-2xl border border-border bg-card p-8">
-                <h3 className="font-serif text-lg text-foreground">Tax Documents</h3>
+                <h3 className="text-lg text-foreground">Tax Documents</h3>
                 <ul className="mt-6 space-y-3">
                   {requiredDocuments.taxDocuments.map((doc) => (
                     <li key={doc} className="flex items-start gap-3">
@@ -443,7 +443,7 @@ export default function IndividualTaxPage() {
               </div>
 
               <div className="rounded-2xl border border-border bg-card p-8">
-                <h3 className="font-serif text-lg text-foreground">Supporting Documents</h3>
+                <h3 className="text-lg text-foreground">Supporting Documents</h3>
                 <ul className="mt-6 grid gap-2 sm:grid-cols-2">
                   {requiredDocuments.supportingDocuments.map((doc) => (
                     <li key={doc} className="flex items-start gap-2">
@@ -473,7 +473,7 @@ export default function IndividualTaxPage() {
             transition={{ duration: 0.6 }}
             className="mb-20 scroll-mt-24"
           >
-            <h2 className="font-serif text-3xl tracking-tight text-foreground">
+            <h2 className="text-3xl text-foreground">
               2025 Federal Income Tax Brackets
             </h2>
             <p className="mt-4 max-w-2xl text-muted-foreground">
@@ -530,7 +530,7 @@ export default function IndividualTaxPage() {
             transition={{ duration: 0.6 }}
             className="rounded-2xl bg-foreground p-8 text-center sm:p-12"
           >
-            <h2 className="font-serif text-3xl tracking-tight text-background">
+            <h2 className="text-3xl text-background">
               Ready to take the stress out of tax season?
             </h2>
             <p className="mx-auto mt-4 max-w-xl text-background/70">

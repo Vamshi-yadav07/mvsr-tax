@@ -333,7 +333,7 @@ export default function ForeignInvestmentPage() {
     <main>
       {/* Hero Section */}
       <section className="relative border-b border-border">
-        <div className="mx-auto max-w-6xl px-6 py-16 lg:px-8 lg:py-24">
+        <div className="mx-auto max-w-page px-6 py-16 lg:px-8 lg:py-24">
           {/* Breadcrumb */}
           <motion.div
             initial={{ opacity: 0, y: 10 }}
@@ -362,7 +362,7 @@ export default function ForeignInvestmentPage() {
                 Foreign Investment Services
               </p>
               
-              <h1 className="font-serif text-4xl leading-tight tracking-tight text-foreground sm:text-5xl">
+              <h1 className="text-4xl leading-tight text-foreground sm:text-5xl">
                 Investment Services in India{" "}
                 <span className="text-primary">for U.S. Residents</span>
               </h1>
@@ -410,7 +410,7 @@ export default function ForeignInvestmentPage() {
                 <div className="mb-4 flex size-12 items-center justify-center rounded-xl bg-primary/10">
                   <Globe className="size-6 text-primary" />
                 </div>
-                <h3 className="font-serif text-lg text-foreground">
+                <h3 className="text-lg text-foreground">
                   Invest with Confidence
                 </h3>
                 <p className="mt-3 text-sm text-muted-foreground">
@@ -442,7 +442,7 @@ export default function ForeignInvestmentPage() {
 
       {/* Main Content */}
       <section className="relative">
-        <div className="mx-auto max-w-6xl px-6 py-20 lg:px-8 lg:py-28">
+        <div className="mx-auto max-w-page px-6 py-20 lg:px-8 lg:py-28">
           {/* Services */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -452,7 +452,7 @@ export default function ForeignInvestmentPage() {
             className="mb-20"
           >
             <div className="mb-12 max-w-2xl">
-              <h2 className="font-serif text-3xl tracking-tight text-foreground">
+              <h2 className="text-3xl text-foreground">
                 How We Can Help You
               </h2>
               <p className="mt-4 text-muted-foreground">
@@ -475,7 +475,7 @@ export default function ForeignInvestmentPage() {
                     <div className="mb-4 flex size-12 items-center justify-center rounded-xl bg-primary/10">
                       <Icon className="size-6 text-primary" />
                     </div>
-                    <h3 className="font-serif text-lg text-foreground">{service.title}</h3>
+                    <h3 className="text-lg text-foreground">{service.title}</h3>
                     <p className="mt-2 text-sm text-muted-foreground">{service.description}</p>
                   </motion.div>
                 )
@@ -492,7 +492,7 @@ export default function ForeignInvestmentPage() {
             className="mb-20"
           >
             <div className="mb-12 max-w-2xl">
-              <h2 className="font-serif text-3xl tracking-tight text-foreground">
+              <h2 className="text-3xl text-foreground">
                 Our Process
               </h2>
               <p className="mt-4 text-muted-foreground">
@@ -511,7 +511,7 @@ export default function ForeignInvestmentPage() {
                   className="relative text-center"
                 >
                   <div className="mx-auto mb-4 flex size-16 items-center justify-center rounded-full border-2 border-primary bg-primary/10">
-                    <span className="font-serif text-xl text-primary">{step.number}</span>
+                    <span className="text-xl text-primary">{step.number}</span>
                   </div>
                   <h3 className="font-medium text-foreground">{step.title}</h3>
                   <p className="mt-2 text-sm text-muted-foreground">{step.description}</p>
@@ -529,7 +529,7 @@ export default function ForeignInvestmentPage() {
             className="mb-20"
           >
             <div className="mb-12 max-w-2xl">
-              <h2 className="font-serif text-3xl tracking-tight text-foreground">
+              <h2 className="text-3xl text-foreground">
                 Why Choose FynovaTax
               </h2>
               <p className="mt-4 text-muted-foreground">
@@ -572,7 +572,7 @@ export default function ForeignInvestmentPage() {
           >
             <div className="grid gap-12 lg:grid-cols-12 lg:gap-16">
               <div className="lg:col-span-4">
-                <h2 className="font-serif text-3xl tracking-tight text-foreground">
+                <h2 className="text-3xl text-foreground">
                   Frequently Asked Questions
                 </h2>
                 <p className="mt-4 text-muted-foreground">
@@ -606,7 +606,7 @@ export default function ForeignInvestmentPage() {
           >
             <div className="grid gap-12 lg:grid-cols-2 lg:gap-16">
               <div>
-                <h2 className="font-serif text-3xl tracking-tight text-foreground">
+                <h2 className="text-3xl text-foreground">
                   Ready to Invest in India?
                 </h2>
                 <p className="mt-4 text-muted-foreground">
@@ -638,7 +638,7 @@ export default function ForeignInvestmentPage() {
               </div>
 
               <div className="rounded-2xl border border-border bg-card p-8">
-                <h3 className="mb-6 font-serif text-lg text-foreground">Start Your Investment Journey</h3>
+                <h3 className="mb-6 text-lg text-foreground">Start Your Investment Journey</h3>
                 <ContactForm />
               </div>
             </div>
@@ -655,7 +655,7 @@ export default function ForeignInvestmentPage() {
             <div className="mx-auto mb-6 flex size-16 items-center justify-center rounded-2xl bg-background/10">
               <Globe className="size-8 text-background" />
             </div>
-            <h2 className="font-serif text-3xl tracking-tight text-background">
+            <h2 className="text-3xl text-background">
               Invest in India with Confidence
             </h2>
             <p className="mx-auto mt-4 max-w-xl text-background/70">

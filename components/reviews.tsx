@@ -69,7 +69,7 @@ export function Reviews() {
 
   return (
     <section className="relative overflow-hidden border-t border-border py-24 lg:py-32">
-      <div className="mx-auto max-w-6xl px-6 lg:px-8">
+      <div className="mx-auto max-w-page px-6 lg:px-8">
         {/* Header */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -82,7 +82,7 @@ export function Reviews() {
             <p className="mb-4 text-sm font-medium uppercase tracking-[0.2em] text-muted-foreground">
               Testimonials
             </p>
-            <h2 className="font-serif text-3xl leading-tight tracking-tight text-foreground sm:text-4xl">
+            <h2 className="text-3xl leading-tight text-foreground sm:text-4xl">
               What our clients say
             </h2>
           </div>

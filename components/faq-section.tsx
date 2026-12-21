@@ -56,7 +56,7 @@ function FAQAccordionItem({
         className="flex w-full items-center justify-between gap-6 py-6 text-left transition-colors"
         aria-expanded={isOpen}
       >
-        <span className="font-serif text-lg text-foreground sm:text-xl">
+        <span className="text-lg text-foreground sm:text-xl">
           {item.question}
         </span>
         <span className="shrink-0 rounded-full border border-border p-2 transition-colors">
@@ -96,7 +96,7 @@ export function FAQSection() {
 
   return (
     <section className="relative overflow-hidden border-t border-border">
-      <div className="mx-auto max-w-6xl px-6 py-24 lg:px-8 lg:py-32">
+      <div className="mx-auto max-w-page px-6 py-24 lg:px-8 lg:py-32">
         <div className="grid gap-16 lg:grid-cols-12 lg:gap-20">
           {/* Header */}
           <motion.div
@@ -109,7 +109,7 @@ export function FAQSection() {
             <p className="mb-4 text-sm font-medium uppercase tracking-[0.2em] text-muted-foreground">
               FAQ
             </p>
-            <h2 className="font-serif text-3xl leading-tight tracking-tight text-foreground sm:text-4xl">
+            <h2 className="text-3xl leading-tight text-foreground sm:text-4xl">
               Common questions
             </h2>
             <p className="mt-6 text-muted-foreground leading-relaxed">
